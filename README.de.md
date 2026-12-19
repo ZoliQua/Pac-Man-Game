@@ -3,7 +3,7 @@
 [English](README.md) · **Deutsch** · [Magyar](README.hu.md)
 
 Ein schlankes, typsicheres Pac-Man mit **React 18**, **Vite** und **TypeScript** — spielbar mit der Tastatur oder auf dem Handy, rasterbasiertes DOM, kein Canvas, keine Game-Engine.
-Läuft für sich allein **und** als eines der fünfzehn Spiele von **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**.
+Läuft für sich allein **und** als eines der achtzehn Spiele von **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**.
 
 [![CI](https://github.com/ZoliQua/Pac-Man-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Pac-Man-Game/actions/workflows/ci.yml)
 ![license](https://img.shields.io/badge/license-MIT-green)
@@ -51,6 +51,9 @@ Jedes Spiel ist ein eigenständiges Repo, das sich auch ins Portal einklinkt. Al
 | ♠️ Solitär | [Solitaire-Game](https://github.com/ZoliQua/Solitaire-Game) | Karten |
 | 🎴 Ulti | [Ulti-Game](https://github.com/ZoliQua/Ulti-Game) | Karten |
 | 🌰 Schnapsen | [Snapszer-Game](https://github.com/ZoliQua/Snapszer-Game) | Karten |
+| ♟️ Dame | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Strategie |
+| 🔳 Sudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logik |
+| 🖼️ Nonogramm | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logik |
 
 ## ✨ Funktionen
 
